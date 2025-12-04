@@ -51,10 +51,12 @@
   <script type="importmap">
 {
   "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
     "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
-    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
     "react/": "https://aistudiocdn.com/react@^19.2.1/",
-    "react": "https://aistudiocdn.com/react@^19.2.1"
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6"
   }
 }
 </script>
@@ -67,7 +69,7 @@
             <div style="font-size: 14px; opacity: 0.8;">游戏资源加载中...</div>
         </div>
     </div>
-    <!-- CRITICAL FIX: Explicitly link the entry point for Vite/Vercel builds -->
+    <!-- Script entry point for Vite -->
     <script type="module" src="/index.tsx"></script>
   </body>
 </html>
