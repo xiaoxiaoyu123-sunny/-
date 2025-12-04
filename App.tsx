@@ -10,7 +10,8 @@ const App: React.FC = () => {
   const [stage, setStage] = useState<GameStage>(GameStage.Setup);
   const [gameMode, setGameMode] = useState<GameMode>(GameMode.SinglePlayer);
   const [players, setPlayers] = useState<Player[]>([]);
-  const [deck, setDeck] = useState<Card[]>([]); // eslint-disable-line @typescript-eslint/no-unused-vars
+  // Fix: Removed unused 'deck' variable by using comma skip
+  const [, setDeck] = useState<Card[]>([]); 
   const [customNames, setCustomNames] = useState<string[]>([]);
   
   // State for Local Multiplayer Peeking
