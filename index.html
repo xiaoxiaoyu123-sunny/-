@@ -21,6 +21,8 @@
         /* Prevent pull-to-refresh on mobile */
         overscroll-behavior-y: contain; 
         -webkit-tap-highlight-color: transparent;
+        margin: 0;
+        padding: 0;
       }
       
       .felt-texture {
@@ -58,6 +60,14 @@
 </script>
 </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+        <!-- Loading placeholder to prevent white screen while JS loads -->
+        <div style="height: 100vh; width: 100vw; background-color: #0f172a; display: flex; align-items: center; justify-content: center; flex-direction: column; color: #eab308; font-family: sans-serif;">
+            <div style="font-size: 24px; font-weight: bold; margin-bottom: 16px;">炸金花</div>
+            <div style="font-size: 14px; opacity: 0.8;">游戏资源加载中...</div>
+        </div>
+    </div>
+    <!-- CRITICAL FIX: Explicitly link the entry point for Vite/Vercel builds -->
+    <script type="module" src="/index.tsx"></script>
   </body>
 </html>
